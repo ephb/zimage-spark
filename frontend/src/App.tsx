@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Zap, Github } from 'lucide-react'
-import { PromptInput, LoadingScreen, ImageDisplay, GenerationOptions } from './components'
+import { useTranslation } from 'react-i18next'
+import { PromptInput, LoadingScreen, ImageDisplay, LanguageSwitcher, GenerationOptions } from './components'
 import { useImageGeneration } from './hooks/useImageGeneration'
 
 interface GeneratedImage {
@@ -12,6 +13,7 @@ interface GeneratedImage {
 }
 
 function App() {
+  const { t } = useTranslation()
   const [currentPrompt, setCurrentPrompt] = useState('')
   const [currentOptions, setCurrentOptions] = useState<GenerationOptions | null>(null)
   const [generatedImage, setGeneratedImage] = useState<GeneratedImage | null>(null)
@@ -69,7 +71,7 @@ function App() {
             </div>
             <div>
               <h1 className="text-xl font-bold gradient-text">MagicEcole</h1>
-              <p className="text-xs text-white/40">AI 이미지 생성기</p>
+              <p className="text-xs text-white/40">{t('app.title')}</p>
             </div>
           </motion.div>
 
@@ -85,6 +87,14 @@ function App() {
             <Github className="w-4 h-4" />
             <span className="text-sm hidden sm:inline">GitHub</span>
           </motion.a>
+
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ delay: 0.1 }}
+          >
+            <LanguageSwitcher />
+          </motion.div>
         </div>
       </header>
 
@@ -114,7 +124,7 @@ function App() {
                   transition={{ delay: 0.1 }}
                   className="text-white/60 text-lg"
                 >
-                  당신의 상상을 AI로 멋진 이미지로 만들어보세요
+                  {t('app.subtitle')}
                 </motion.p>
               </div>
 
@@ -128,7 +138,7 @@ function App() {
                   className="mt-4 p-4 bg-red-500/10 border border-red-500/20 rounded-xl text-center"
                 >
                   <p className="text-red-400">
-                    {error.message || '이미지 생성에 실패했습니다. 다시 시도해주세요.'}
+                    {error.message || t('common.failedToGenerate')}
                   </p>
                 </motion.div>
               )}
@@ -174,7 +184,7 @@ function App() {
                   onClick={handleNewImage}
                   className="text-white/60 hover:text-white/80 transition-colors underline underline-offset-4"
                 >
-                  새 이미지 만들기
+                  {t('common.createNewImage')}
                 </button>
               </motion.div>
             </motion.div>
@@ -184,7 +194,7 @@ function App() {
 
       {/* Footer */}
       <footer className="py-4 px-4 text-center text-white/30 text-sm">
-        <p>MagicEcole - Z-Image Turbo 기반 AI 이미지 생성기</p>
+        <p>{t('app.footer')}</p>
       </footer>
     </div>
   )

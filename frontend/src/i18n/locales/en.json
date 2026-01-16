@@ -1,0 +1,74 @@
+{
+  "common": {
+    "generate": "Generate",
+    "regenerate": "Regenerate",
+    "download": "Download",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "copyPrompt": "Copy Prompt",
+    "options": "Options",
+    "fast": "Fast",
+    "highQuality": "High Quality",
+    "generating": "Generating...",
+    "generationComplete": "Generation Complete!",
+    "createNewImage": "Create New Image",
+    "failedToGenerate": "Failed to generate image. Please try again."
+  },
+  "app": {
+    "title": "AI Image Generator",
+    "subtitle": "Turn your imagination into stunning images with AI",
+    "footer": "MagicEcole - AI Image Generator based on Z-Image Turbo"
+  },
+  "prompt": {
+    "placeholder": "Describe the image you want to create...",
+    "imageSize": "Image Size",
+    "inferenceSteps": "Inference Steps: {{steps}}",
+    "trySample": "Try Sample Prompts",
+    "generateThis": "Generate this image",
+    "helperText": "Click to copy prompt • Double click or click ✨ to generate",
+    "samples": {
+      "cyberpunk": {
+        "title": "Cyberpunk City",
+        "prompt": "Futuristic cyberpunk cityscape at night, neon lights reflecting on wet streets, flying cars, massive skyscrapers with holographic advertisements, cinematic lighting, 8k, ultra-high resolution"
+      },
+      "dragon": {
+        "title": "Fantasy Dragon",
+        "prompt": "Majestic dragon perched on a mountain peak at sunset, iridescent scales, wings spread wide, fantasy art style, dramatic lighting, highly detailed"
+      },
+      "astronaut": {
+        "title": "Space Explorer",
+        "prompt": "Astronaut floating in deep space, vibrant nebula in the background, Earth visible in the distance, realistic, cinematic composition, volumetric lighting"
+      },
+      "forest": {
+        "title": "Magical Forest",
+        "prompt": "Magical forest with glowing mushrooms and fairy lights, ancient trees with twisted roots, misty atmosphere, fantasy art, mystical lighting, Studio Ghibli style"
+      },
+      "robot": {
+        "title": "Steampunk Robot",
+        "prompt": "Steampunk mechanical robot made of brass gears and copper pipes, Victorian era style, intricate details, warm lighting, industrial background, ArtStation quality"
+      },
+      "sunset": {
+        "title": "Ocean Sunset",
+        "prompt": "Stunning ocean sunset with dramatic clouds, golden hour lighting, waves crashing on rocky shore, vibrant orange and purple sky, landscape photography style"
+      }
+    }
+  },
+  "loading": {
+    "tips": [
+      "Z-Image enables ultra-fast generation with just 8 inference steps.",
+      "The 6 billion parameter model provides high-quality results in less than 1 second.",
+      "Adding more details to your prompt can lead to better results.",
+      "English prompts produce more consistent results.",
+      "Z-Image runs efficiently on standard GPUs with 16GB VRAM.",
+      "The S3-DiT architecture enables single-stream diffusion."
+    ],
+    "steps": [
+      "Preparing canvas...",
+      "Mixing colors...",
+      "Visualizing your imagination...",
+      "Finishing touches...",
+      "Almost done..."
+    ],
+    "enteredPrompt": "Entered Prompt:"
+  }
+}
