@@ -47,7 +47,7 @@ export default function ImageDisplay({
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.2 }}
-          className="relative rounded-2xl overflow-hidden shadow-2xl shadow-purple-500/20"
+          className="relative rounded-2xl overflow-hidden shadow-2xl shadow-brand/20"
         >
           <img
             src={imageBase64}
@@ -56,7 +56,7 @@ export default function ImageDisplay({
           />
 
           {/* Overlay on hover */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent
+          <div className="absolute inset-0 bg-black/40
                         opacity-0 group-hover:opacity-100 transition-opacity duration-300">
             <div className="absolute bottom-4 left-4 right-4">
               <p className="text-white text-sm line-clamp-2">{prompt}</p>
@@ -70,8 +70,8 @@ export default function ImageDisplay({
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.3 }}
           className="absolute -top-3 -right-3 flex items-center gap-1.5 px-3 py-1.5
-                   bg-gradient-to-r from-green-500 to-emerald-500 rounded-full
-                   shadow-lg shadow-green-500/30"
+                   bg-emerald-500 rounded-full
+                   shadow-lg shadow-emerald-500/30"
         >
           <Sparkles className="w-4 h-4 text-white" />
           <span className="text-sm font-medium text-white">생성 완료!</span>
@@ -137,10 +137,9 @@ export default function ImageDisplay({
             whileTap={{ scale: 0.98 }}
             onClick={onRegenerate}
             className="flex items-center gap-2 px-5 py-2.5
-                     bg-gradient-to-r from-purple-600 to-pink-600
-                     hover:from-purple-500 hover:to-pink-500
+                     bg-brand hover:bg-brand/90
                      rounded-xl text-white font-medium transition-all
-                     shadow-lg shadow-purple-500/25"
+                     shadow-lg shadow-brand/25"
           >
             <RefreshCw className="w-4 h-4" />
             다시 생성

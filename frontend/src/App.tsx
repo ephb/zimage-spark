@@ -64,11 +64,11 @@ function App() {
             animate={{ opacity: 1, x: 0 }}
             className="flex items-center gap-3"
           >
-            <div className="p-2 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl">
+            <div className="p-2 bg-brand rounded-xl">
               <Zap className="w-6 h-6 text-white" />
             </div>
             <div>
-              <h1 className="text-xl font-bold gradient-text">MagicEcole</h1>
+              <h1 className="text-xl font-bold gradient-text">Z-Image Studio</h1>
               <p className="text-xs text-white/40">AI 이미지 생성기</p>
             </div>
           </motion.div>
@@ -106,7 +106,7 @@ function App() {
                   animate={{ opacity: 1, y: 0 }}
                   className="text-4xl sm:text-5xl font-bold mb-4"
                 >
-                  <span className="gradient-text">MagicEcole</span>
+                  <span className="gradient-text">Z-Image Studio</span>
                 </motion.h2>
                 <motion.p
                   initial={{ opacity: 0, y: 20 }}
@@ -184,7 +184,7 @@ function App() {
 
       {/* Footer */}
       <footer className="py-4 px-4 text-center text-white/30 text-sm">
-        <p>MagicEcole - Z-Image Turbo 기반 AI 이미지 생성기</p>
+        <p>Z-Image Studio - Z-Image Turbo 기반 AI 이미지 생성기</p>
       </footer>
     </div>
   )

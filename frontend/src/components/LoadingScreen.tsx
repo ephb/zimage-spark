@@ -74,18 +74,18 @@ export default function LoadingScreen({ prompt }: LoadingScreenProps) {
             repeat: Infinity,
             ease: "easeInOut",
           }}
-          className="absolute inset-0 w-32 h-32 rounded-full bg-gradient-to-r from-purple-500 to-pink-500 blur-xl"
+          className="absolute inset-0 w-32 h-32 rounded-full bg-brand/30 blur-xl"
         />
 
         {/* Main animated circle */}
         <div className="relative w-32 h-32">
-          {/* Spinning gradient border */}
+          {/* Spinning border */}
           <motion.div
             animate={{ rotate: 360 }}
             transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
-            className="absolute inset-0 rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-purple-500 p-1"
+            className="absolute inset-0 rounded-full border-2 border-brand border-t-transparent p-1"
           >
-            <div className="w-full h-full rounded-full bg-[#0f0f1a]" />
+            <div className="w-full h-full rounded-full bg-dark" />
           </motion.div>
 
           {/* Center icon */}
@@ -101,7 +101,7 @@ export default function LoadingScreen({ prompt }: LoadingScreenProps) {
                 ease: "easeInOut",
               }}
             >
-              <Wand2 className="w-12 h-12 text-purple-400" />
+              <Wand2 className="w-12 h-12 text-brand" />
             </motion.div>
           </div>
 
@@ -126,7 +126,7 @@ export default function LoadingScreen({ prompt }: LoadingScreenProps) {
                 top: `${50 + Math.sin((i / 6) * Math.PI * 2) * 40}%`,
               }}
             >
-              <Sparkles className="w-4 h-4 text-pink-400" />
+              <Sparkles className="w-4 h-4 text-brand" />
             </motion.div>
           ))}
         </div>
@@ -149,7 +149,7 @@ export default function LoadingScreen({ prompt }: LoadingScreenProps) {
             initial={{ width: 0 }}
             animate={{ width: `${progress}%` }}
             transition={{ duration: 0.5 }}
-            className="h-full bg-gradient-to-r from-purple-500 to-pink-500 rounded-full"
+            className="h-full bg-brand rounded-full"
           />
         </div>
         <div className="flex justify-between mt-2 text-sm text-white/40">
@@ -172,7 +172,7 @@ export default function LoadingScreen({ prompt }: LoadingScreenProps) {
         exit={{ opacity: 0, y: -20 }}
         className="flex items-center gap-3 px-6 py-4 bg-white/5 rounded-xl max-w-md"
       >
-        <CurrentTipIcon className="w-5 h-5 text-purple-400 flex-shrink-0" />
+        <CurrentTipIcon className="w-5 h-5 text-brand flex-shrink-0" />
         <p className="text-sm text-white/70">{TIPS[tipIndex].text}</p>
       </motion.div>
     </motion.div>
