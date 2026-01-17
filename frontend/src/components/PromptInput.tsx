@@ -102,7 +102,7 @@ export default function PromptInput({ onSubmit, isLoading }: PromptInputProps) {
             rows={3}
             className="w-full px-5 py-4 bg-white/5 border border-white/10 rounded-2xl
                      text-white placeholder-white/40 resize-none
-                     focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50
+                     focus:outline-none focus:ring-2 focus:ring-brand/50 focus:border-brand/50
                      disabled:opacity-50 disabled:cursor-not-allowed
                      transition-all duration-200"
           />
@@ -132,11 +132,10 @@ export default function PromptInput({ onSubmit, isLoading }: PromptInputProps) {
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
             className="flex items-center gap-2 px-6 py-3
-                     bg-gradient-to-r from-purple-600 to-pink-600
-                     hover:from-purple-500 hover:to-pink-500
+                     bg-brand hover:bg-brand/90
                      rounded-xl font-medium text-white
                      disabled:opacity-50 disabled:cursor-not-allowed
-                     transition-all duration-200 shadow-lg shadow-purple-500/25"
+                     transition-all duration-200 shadow-lg shadow-brand/25"
           >
             <Sparkles className="w-5 h-5" />
             생성하기
@@ -163,7 +162,7 @@ export default function PromptInput({ onSubmit, isLoading }: PromptInputProps) {
                     className={`px-3 py-1.5 rounded-lg text-sm transition-all
                       ${
                         selectedSize.label === size.label
-                          ? 'bg-purple-600 text-white'
+                          ? 'bg-brand text-white'
                           : 'bg-white/5 text-white/60 hover:bg-white/10 hover:text-white/80'
                       }`}
                   >
@@ -188,7 +187,7 @@ export default function PromptInput({ onSubmit, isLoading }: PromptInputProps) {
                          [&::-webkit-slider-thumb]:appearance-none
                          [&::-webkit-slider-thumb]:w-4
                          [&::-webkit-slider-thumb]:h-4
-                         [&::-webkit-slider-thumb]:bg-purple-500
+                         [&::-webkit-slider-thumb]:bg-brand
                          [&::-webkit-slider-thumb]:rounded-full
                          [&::-webkit-slider-thumb]:cursor-pointer"
               />
@@ -209,7 +208,7 @@ export default function PromptInput({ onSubmit, isLoading }: PromptInputProps) {
         className="mt-8"
       >
         <div className="flex items-center gap-2 mb-4">
-          <Wand2 className="w-4 h-4 text-purple-400" />
+          <Wand2 className="w-4 h-4 text-brand" />
           <span className="text-sm text-white/60">샘플 프롬프트 사용해보기</span>
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
@@ -227,7 +226,7 @@ export default function PromptInput({ onSubmit, isLoading }: PromptInputProps) {
                 onDoubleClick={() => handleSampleGenerate(sample.prompt)}
                 disabled={isLoading}
                 className="w-full p-3 bg-white/5 hover:bg-white/10 border border-white/10
-                         hover:border-purple-500/50 rounded-xl text-left
+                         hover:border-brand/50 rounded-xl text-left
                          transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 <div className="flex items-center gap-2 mb-1">
@@ -245,7 +244,7 @@ export default function PromptInput({ onSubmit, isLoading }: PromptInputProps) {
                 whileTap={{ scale: 0.95 }}
                 onClick={() => handleSampleGenerate(sample.prompt)}
                 disabled={isLoading}
-                className="absolute top-2 right-2 p-1.5 bg-purple-600 hover:bg-purple-500
+                className="absolute top-2 right-2 p-1.5 bg-brand hover:bg-brand/90
                          rounded-lg opacity-0 group-hover:opacity-100 transition-all duration-200
                          disabled:opacity-50 disabled:cursor-not-allowed"
                 title="이 이미지 생성하기"

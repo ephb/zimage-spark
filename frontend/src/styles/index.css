@@ -9,7 +9,7 @@
 
   color-scheme: dark;
   color: rgba(255, 255, 255, 0.87);
-  background-color: #0f0f1a;
+  background-color: #1e1e1d;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -20,7 +20,7 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 50%, #16213e 100%);
+  background: #1e1e1d;
 }
 
 /* Custom scrollbar */
@@ -29,11 +29,11 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #1a1a2e;
+  background: #1e1e1d;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #4a4a6a;
+  background: #333332;
   border-radius: 4px;
 }
 
@@ -41,12 +41,9 @@ body {
   background: #6a6a8a;
 }
 
-/* Gradient text */
+/* Highlight text (was gradient) */
 .gradient-text {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: #f18e77;
 }
 
 /* Glass effect */
