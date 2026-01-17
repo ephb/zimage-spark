@@ -6,6 +6,7 @@ import logging
 from pathlib import Path
 
 from .api import router
+from .api.openai import openai_router
 from .core import settings
 
 # Configure logging
@@ -57,6 +58,7 @@ app.mount(
 
 # Include API routes
 app.include_router(router, prefix="/api")
+app.include_router(openai_router, prefix="/v1")
 
 
 @app.get("/")
