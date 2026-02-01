@@ -1,0 +1,74 @@
+{
+  "common": {
+    "generate": "Generieren",
+    "regenerate": "Neu generieren",
+    "download": "Herunterladen",
+    "copy": "Kopieren",
+    "copied": "Kopiert!",
+    "copyPrompt": "Prompt kopieren",
+    "options": "Optionen",
+    "fast": "Schnell",
+    "highQuality": "Hohe Qualität",
+    "generating": "Generiere...",
+    "generationComplete": "Generierung abgeschlossen!",
+    "createNewImage": "Neues Bild erstellen",
+    "failedToGenerate": "Bildgenerierung fehlgeschlagen. Bitte versuche es erneut."
+  },
+  "app": {
+    "title": "AI-Bildgenerator",
+    "subtitle": "Verwandle deine Fantasie mit KI in atemberaubende Bilder",
+    "footer": "MagicEcole - AI-Bildgenerator basierend auf Z-Image Turbo"
+  },
+  "prompt": {
+    "placeholder": "Beschreibe das Bild, das du erstellen möchtest...",
+    "imageSize": "Bildgröße",
+    "inferenceSteps": "Inferenzschritte: {{steps}}",
+    "trySample": "Beispiel-Prompts ausprobieren",
+    "generateThis": "Dieses Bild generieren",
+    "helperText": "Klicken zum Kopieren des Prompts • Doppelklick oder Klick auf ✨ zum Generieren",
+    "samples": {
+      "cyberpunk": {
+        "title": "Cyberpunk-Stadt",
+        "prompt": "Futuristische Cyberpunk-Stadtlandschaft bei Nacht, Neonlichter reflektieren auf nassen Straßen, fliegende Autos, massive Wolkenkratzer mit holografischer Werbung, filmische Beleuchtung, 8k, ultra-hochauflösend"
+      },
+      "dragon": {
+        "title": "Fantasie-Drache",
+        "prompt": "Majestätischer Drache sitzt bei Sonnenuntergang auf einem Berggipfel, schillernde Schuppen, weit ausgebreitete Flügel, Fantasie-Kunststil, dramatische Beleuchtung, sehr detailliert"
+      },
+      "astronaut": {
+        "title": "Weltraumforscher",
+        "prompt": "Astronaut schwebt im tiefen Weltraum, lebhafter Nebel im Hintergrund, Erde in der Ferne sichtbar, realistisch, filmische Komposition, volumetrische Beleuchtung"
+      },
+      "forest": {
+        "title": "Zauberwald",
+        "prompt": "Zauberwald mit leuchtenden Pilzen und Feenlichtern, alte Bäume mit verdrehten Wurzeln, neblige Atmosphäre, Fantasie-Kunst, mystische Beleuchtung, Studio-Ghibli-Stil"
+      },
+      "robot": {
+        "title": "Steampunk-Roboter",
+        "prompt": "Steampunk-mechanischer Roboter aus Messingzahnrädern und Kupferrohren, viktorianischer Stil, komplizierte Details, warme Beleuchtung, industrieller Hintergrund, ArtStation-Qualität"
+      },
+      "sunset": {
+        "title": "Meeres-Sonnenuntergang",
+        "prompt": "Atemberaubender Meeres-Sonnenuntergang mit dramatischen Wolken, Golden-Hour-Beleuchtung, Wellen schlagen an die felsige Küste, lebhafter orangefarbener und lila Himmel, Landschaftsfotografiestil"
+      }
+    }
+  },
+  "loading": {
+    "tips": [
+      "Z-Image ermöglicht ultraschnelle Generierung mit nur 8 Inferenzschritten.",
+      "Das 6-Milliarden-Parameter-Modell liefert hochwertige Ergebnisse in weniger als 1 Sekunde.",
+      "Mehr Details in deinem Prompt können zu besseren Ergebnissen führen.",
+      "Englische Prompts erzeugen konsistentere Ergebnisse.",
+      "Z-Image läuft effizient auf Standard-GPUs mit 16 GB VRAM.",
+      "Die S3-DiT-Architektur ermöglicht Single-Stream-Diffusion."
+    ],
+    "steps": [
+      "Leinwand wird vorbereitet...",
+      "Farben werden gemischt...",
+      "Deine Fantasie wird visualisiert...",
+      "Letzte Schliffe...",
+      "Fast fertig..."
+    ],
+    "enteredPrompt": "Eingegebener Prompt:"
+  }
+}

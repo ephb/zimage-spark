@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { Download, RefreshCw, Copy, Check, Clock, Sparkles } from 'lucide-react'
 import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
 
 interface ImageDisplayProps {
   imageBase64: string
@@ -17,6 +18,7 @@ export default function ImageDisplay({
   prompt,
   onRegenerate,
 }: ImageDisplayProps) {
+  const { t } = useTranslation()
   const [copied, setCopied] = useState(false)
 
   const handleDownload = () => {
@@ -74,7 +76,7 @@ export default function ImageDisplay({
                    shadow-lg shadow-green-500/30"
         >
           <Sparkles className="w-4 h-4 text-white" />
-          <span className="text-sm font-medium text-white">생성 완료!</span>
+          <span className="text-sm font-medium text-white">{t('common.generationComplete')}</span>
         </motion.div>
       </div>
 
@@ -108,7 +110,7 @@ export default function ImageDisplay({
                      rounded-xl text-white transition-colors"
           >
             <Download className="w-4 h-4" />
-            다운로드
+            {t('common.download')}
           </motion.button>
 
           <motion.button
@@ -122,12 +124,12 @@ export default function ImageDisplay({
             {copied ? (
               <>
                 <Check className="w-4 h-4 text-green-400" />
-                복사됨!
+                {t('common.copied')}
               </>
             ) : (
               <>
                 <Copy className="w-4 h-4" />
-                프롬프트 복사
+                {t('common.copyPrompt')}
               </>
             )}
           </motion.button>
@@ -143,7 +145,7 @@ export default function ImageDisplay({
                      shadow-lg shadow-purple-500/25"
           >
             <RefreshCw className="w-4 h-4" />
-            다시 생성
+            {t('common.regenerate')}
           </motion.button>
         </div>
       </motion.div>
